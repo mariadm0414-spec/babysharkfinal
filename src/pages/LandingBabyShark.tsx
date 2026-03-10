@@ -44,10 +44,7 @@ export default function LandingBabyShark() {
 
     return (
         <div className="min-h-screen bg-slate-50 font-sans text-slate-900 scroll-smooth">
-            {/* Sticky Emergency Banner */}
-            <div className="bg-red-600 text-white py-2 px-4 sticky top-0 z-[60] text-center font-black text-xs md:text-sm tracking-widest uppercase animate-pulse">
-                ⚠️ ¡ÚLTIMOS CUPOS DISPONIBLES CON EL 90% DE DESCUENTO! ⚠️
-            </div>
+
 
             {/* Top Utility Bar */}
             <div className="bg-shark-blue text-white py-3 px-4 overflow-hidden hidden md:block border-b border-white/10">
@@ -95,7 +92,7 @@ export default function LandingBabyShark() {
                     transition={{ delay: 0.1 }}
                     className="text-5xl md:text-7xl font-extrabold leading-[1.1] mb-8 text-shark-blue-dark tracking-tight"
                 >
-                    Deja de improvisar. Sharky diseña el <span className="text-shark-blue">menú de tu bebé</span> en 1 minuto.
+                    Dile adiós a la duda de <span className="text-shark-blue">'¿qué le doy de comer hoy?'</span>. Sharky lo resuelve por ti: El plan de alimentación inteligente para tu bebé.
                 </motion.h1>
 
                 <motion.p
@@ -105,6 +102,21 @@ export default function LandingBabyShark() {
                 >
                     Más de 500 recetas personalizadas, guía de cortes seguros para evitar sustos y 365 cuentos de buenas noches. Todo lo que necesitas para su primer año, en una sola App.
                 </motion.p>
+
+                {/* Video section moved here */}
+                <motion.div
+                    {...fadeIn}
+                    transition={{ delay: 0.25 }}
+                    className="max-w-4xl mx-auto rounded-[3rem] overflow-hidden shadow-2xl shadow-blue-900/10 border-8 border-white group relative aspect-video mb-16"
+                >
+                    <iframe
+                        className="w-full h-full border-0"
+                        src="https://www.youtube.com/embed/5F7-wWVW9p4"
+                        title="SharkyApp Video"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowFullScreen
+                    ></iframe>
+                </motion.div>
 
                 <motion.div
                     {...fadeIn}
@@ -131,20 +143,7 @@ export default function LandingBabyShark() {
                     </div>
                 </motion.div>
 
-                {/* Video Mockup */}
-                <motion.div
-                    {...fadeIn}
-                    transition={{ delay: 0.4 }}
-                    className="max-w-4xl mx-auto rounded-[3rem] overflow-hidden shadow-2xl shadow-blue-900/10 border-8 border-white group relative aspect-video"
-                >
-                    <iframe
-                        className="w-full h-full border-0"
-                        src="https://www.youtube.com/embed/5F7-wWVW9p4"
-                        title="SharkyApp Video"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowFullScreen
-                    ></iframe>
-                </motion.div>
+
             </section>
 
             {/* Trust Section */}
@@ -431,3 +430,4 @@ export default function LandingBabyShark() {
         </div>
     );
 }
+
